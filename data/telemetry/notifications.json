@@ -1,198 +1,30 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-10T16:41:52.177Z",
+  "generated": "2026-12-31T04:18:43.953Z",
   "window_hours": 24,
-  "sampled_since": "2026-12-09T16:41:52.177Z",
+  "sampled_since": "2026-12-30T04:18:43.953Z",
   "continuous": true,
   "active": [
     {
       "path": "tracker.publishFailed",
       "state": "warn",
       "level": "warn",
-      "message": "The tracker has not published for 60 minutes (2 failed attempts). Last error: GET /repos/mermugug/mermugug.github.io/git/ref/heads/main failed: 401 Unauthorized",
+      "message": "The tracker has not published for 60 minutes (2 failed attempts). Last error: fetch failed",
       "method": [
         "visual",
         "sound"
       ],
-      "timestamp": "2026-11-29T22:44:04.551Z",
-      "since": "2026-11-26T18:40:53.514Z"
+      "timestamp": "2026-12-30T23:08:52.803Z",
+      "since": "2026-12-30T23:09:56.238Z"
     }
   ],
   "events": [
     {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
+      "path": "tracker.publishFailed",
       "state": "warn",
       "level": "warn",
-      "message": "No contact with sensor for 65.746 seconds",
-      "at": "2026-12-09T17:20:18.630Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 79.747 seconds",
-      "at": "2026-12-09T17:25:17.706Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 74.383 seconds",
-      "at": "2026-12-09T17:27:17.317Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 62.903 seconds",
-      "at": "2026-12-09T17:47:43.576Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 82.748 seconds",
-      "at": "2026-12-09T19:00:29.706Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 61.273 seconds",
-      "at": "2026-12-09T19:08:28.106Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 73.529 seconds",
-      "at": "2026-12-09T21:20:32.295Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 64.504 seconds",
-      "at": "2026-12-09T22:23:19.479Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 60.589 seconds",
-      "at": "2026-12-09T23:09:39.811Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 61.312 seconds",
-      "at": "2026-12-09T23:31:05.228Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 87.003 seconds",
-      "at": "2026-12-10T01:11:44.605Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 72.946 seconds",
-      "at": "2026-12-10T03:04:22.025Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 65.184 seconds",
-      "at": "2026-12-10T03:07:21.764Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 69.278 seconds",
-      "at": "2026-12-10T04:11:08.914Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 61.674 seconds",
-      "at": "2026-12-10T04:24:06.304Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 76.499 seconds",
-      "at": "2026-12-10T04:41:32.197Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 62.873 seconds",
-      "at": "2026-12-10T04:48:00.707Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 79.247 seconds",
-      "at": "2026-12-10T06:30:39.665Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 80.768 seconds",
-      "at": "2026-12-10T07:27:57.721Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 65.496 seconds",
-      "at": "2026-12-10T09:17:06.601Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 60.911 seconds",
-      "at": "2026-12-10T09:23:05.282Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 79.061 seconds",
-      "at": "2026-12-10T10:27:22.206Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 80.059 seconds",
-      "at": "2026-12-10T11:00:15.268Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 65.777 seconds",
-      "at": "2026-12-10T12:11:01.458Z"
-    },
-    {
-      "path": "sensors.blackwater.stern-D3-8C-0D-58-BA-27",
-      "state": "warn",
-      "level": "warn",
-      "message": "No contact with sensor for 70.351 seconds",
-      "at": "2026-12-10T15:35:20.336Z"
+      "message": "The tracker has not published for 60 minutes (2 failed attempts). Last error: fetch failed",
+      "at": "2026-12-30T23:08:52.817Z"
     }
   ]
 }
