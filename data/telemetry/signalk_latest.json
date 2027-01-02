@@ -22,27 +22,27 @@
           "description": "Depth from surface. Commonly abbreviated DBS; the total water depth.",
           "units": "m"
         },
-        "value": 3.76,
+        "value": 3.5999999999999996,
         "$source": "derived-data",
-        "timestamp": "2027-01-02T05:22:09.804Z"
+        "timestamp": "2027-01-02T06:22:00.917Z"
       },
       "belowKeel": {
         "meta": {
           "description": "Depth below keel. Commonly abbreviated DBK; the water left under the keel.",
           "units": "m"
         },
-        "value": 1.45,
+        "value": 1.2899999999999998,
         "$source": "derived-data",
-        "timestamp": "2027-01-02T05:22:09.804Z"
+        "timestamp": "2027-01-02T06:22:00.917Z"
       },
       "belowTransducer": {
         "meta": {
           "description": "Depth below Transducer",
           "units": "m"
         },
-        "value": 3.31,
+        "value": 3.15,
         "$source": "can0.35",
-        "timestamp": "2027-01-02T05:22:09.804Z",
+        "timestamp": "2027-01-02T06:22:00.917Z",
         "pgn": 128267
       },
       "belowChartDatum": {
@@ -53,9 +53,9 @@
           },
           "units": "m"
         },
-        "value": 2.564230384112988,
+        "value": 2.5436342653098727,
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:09.804Z"
+        "timestamp": "2027-01-02T06:22:00.918Z"
       }
     },
     "rpi": {
@@ -65,9 +65,9 @@
             "description": "",
             "units": "K"
           },
-          "value": 320.85,
+          "value": 321.95,
           "$source": "signalk-rpi-monitor",
-          "timestamp": "2027-01-02T05:21:56.655Z"
+          "timestamp": "2027-01-02T06:21:44.754Z"
         }
       },
       "cpu": {
@@ -76,46 +76,46 @@
             "description": "",
             "units": "K"
           },
-          "value": 321.1,
+          "value": 321.65,
           "$source": "signalk-rpi-monitor",
-          "timestamp": "2027-01-02T05:21:56.656Z"
+          "timestamp": "2027-01-02T06:21:44.754Z"
         },
         "utilisation": {
           "meta": {
             "description": "",
             "units": "ratio"
           },
-          "value": 0.12,
+          "value": 0.17,
           "$source": "signalk-rpi-monitor",
-          "timestamp": "2027-01-02T05:22:01.599Z"
+          "timestamp": "2027-01-02T06:21:49.693Z"
         },
         "core": {
           "1": {
             "utilisation": {
-              "value": 0.14,
+              "value": 0.17,
               "$source": "signalk-rpi-monitor",
-              "timestamp": "2027-01-02T05:22:01.599Z"
+              "timestamp": "2027-01-02T06:21:49.693Z"
             }
           },
           "2": {
             "utilisation": {
-              "value": 0.06,
+              "value": 0.14,
               "$source": "signalk-rpi-monitor",
-              "timestamp": "2027-01-02T05:22:01.600Z"
+              "timestamp": "2027-01-02T06:21:49.693Z"
             }
           },
           "3": {
             "utilisation": {
-              "value": 0.11,
+              "value": 0.21,
               "$source": "signalk-rpi-monitor",
-              "timestamp": "2027-01-02T05:22:01.600Z"
+              "timestamp": "2027-01-02T06:21:49.693Z"
             }
           },
           "4": {
             "utilisation": {
               "value": 0.16,
               "$source": "signalk-rpi-monitor",
-              "timestamp": "2027-01-02T05:22:01.600Z"
+              "timestamp": "2027-01-02T06:21:49.693Z"
             }
           }
         }
@@ -126,9 +126,9 @@
             "description": "",
             "units": "ratio"
           },
-          "value": 0.79,
+          "value": 0.8,
           "$source": "signalk-rpi-monitor",
-          "timestamp": "2027-01-02T05:21:56.656Z"
+          "timestamp": "2027-01-02T06:21:44.754Z"
         }
       },
       "sd": {
@@ -162,7 +162,7 @@
           },
           "value": 0.61,
           "$source": "signalk-rpi-monitor",
-          "timestamp": "2027-01-02T05:21:56.658Z"
+          "timestamp": "2027-01-02T06:21:44.756Z"
         }
       }
     },
@@ -172,9 +172,9 @@
           "description": "Apparent wind speed. Commonly abbreviated AWS.",
           "units": "m/s"
         },
-        "value": 0,
+        "value": 1.01,
         "$source": "can0.1",
-        "timestamp": "2027-01-02T05:22:10.252Z",
+        "timestamp": "2027-01-02T06:22:01.579Z",
         "pgn": 130306
       },
       "angleApparent": {
@@ -182,9 +182,9 @@
           "description": "Apparent wind angle, negative to port. Commonly abbreviated AWA.",
           "units": "rad"
         },
-        "value": -2.874285307179586,
+        "value": -1.0120853071795866,
         "$source": "can0.1",
-        "timestamp": "2027-01-02T05:22:10.252Z",
+        "timestamp": "2027-01-02T06:22:01.579Z",
         "pgn": 130306
       },
       "directionTrue": {
@@ -192,27 +192,27 @@
           "description": "The wind direction relative to true north.",
           "units": "rad"
         },
-        "value": 3.268214692820414,
+        "value": 5.145714692820414,
         "$source": "derived-data",
-        "timestamp": "2027-01-02T05:22:09.178Z"
+        "timestamp": "2027-01-02T06:22:01.153Z"
       },
       "angleTrueWater": {
         "meta": {
           "description": "True wind angle based on speed through water, negative to port. Commonly abbreviated TWA.",
           "units": "rad"
         },
-        "value": -2.874285307179586,
+        "value": -1.0072853071795862,
         "$source": "derived-data",
-        "timestamp": "2027-01-02T05:22:10.107Z"
+        "timestamp": "2027-01-02T06:22:01.318Z"
       },
       "speedTrue": {
         "meta": {
           "description": "True wind speed.",
           "units": "m/s"
         },
-        "value": 0,
+        "value": 1.01,
         "$source": "derived-data",
-        "timestamp": "2027-01-02T05:22:10.107Z"
+        "timestamp": "2027-01-02T06:22:01.318Z"
       }
     },
     "current": {
@@ -221,36 +221,36 @@
           "description": "The speed component of the water current vector",
           "units": "m/s"
         },
-        "value": 0.04416666666666667,
+        "value": 0.020555555555555553,
         "$source": "derived-data",
-        "timestamp": "2027-01-02T05:22:10.107Z"
+        "timestamp": "2027-01-02T06:22:01.153Z"
       },
       "setTrue": {
         "meta": {
           "description": "The direction component of the water current vector referenced to true (geographic) north",
           "units": "rad"
         },
-        "value": 6.1952,
+        "value": 6.0577,
         "$source": "derived-data",
-        "timestamp": "2027-01-02T05:22:10.107Z"
+        "timestamp": "2027-01-02T06:22:01.153Z"
       },
       "setMagnetic": {
         "meta": {
           "description": "The direction component of the water current vector referenced to magnetic north",
           "units": "rad"
         },
-        "value": 5.9605,
+        "value": 5.8229999999999995,
         "$source": "derived-data",
-        "timestamp": "2027-01-02T05:22:10.107Z"
+        "timestamp": "2027-01-02T06:22:01.153Z"
       },
       "driftImpact": {
         "meta": {
           "description": "Component of the current along the course over ground: positive when the current adds to the speed over ground, negative when it reduces it.",
           "units": "m/s"
         },
-        "value": 0.04416666666666667,
+        "value": 0.020555555555555553,
         "$source": "derived-data",
-        "timestamp": "2027-01-02T05:22:10.107Z"
+        "timestamp": "2027-01-02T06:22:01.153Z"
       }
     },
     "water": {
@@ -259,9 +259,9 @@
           "description": "Water temperature.",
           "units": "K"
         },
-        "value": 286.864,
+        "value": 286.861,
         "$source": "can0.35",
-        "timestamp": "2027-01-02T05:22:09.904Z",
+        "timestamp": "2027-01-02T06:21:59.919Z",
         "pgn": 130316
       }
     },
@@ -269,12 +269,12 @@
       "stationName": {
         "value": "Rincon Point",
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:01.038Z"
+        "timestamp": "2027-01-02T06:21:49.178Z"
       },
       "stationDistance": {
-        "value": 1007.8109215981284,
+        "value": 1006.5446918745262,
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:01.038Z",
+        "timestamp": "2027-01-02T06:21:49.178Z",
         "meta": {
           "units": "m",
           "description": "Distance from the vessel to the station it was given"
@@ -283,7 +283,7 @@
       "datum": {
         "value": "MLLW",
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:01.038Z",
+        "timestamp": "2027-01-02T06:21:49.178Z",
         "meta": {
           "description": "Vertical datum of the tide heights and environment.depth.belowChartDatum: the station's chart datum, such as MLLW, LAT or CD. MSL when the station has none, and then only the heights use it."
         }
@@ -296,22 +296,22 @@
             "category": "depth"
           }
         },
-        "value": 1.216087053656971,
+        "value": 1.0569346689198942,
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:01.038Z"
+        "timestamp": "2027-01-02T06:21:49.178Z"
       },
       "state": {
         "value": "falling",
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:01.038Z",
+        "timestamp": "2027-01-02T06:21:49.178Z",
         "meta": {
           "description": "Tide trend at the current position: rising or falling"
         }
       },
       "timeToNextExtreme": {
-        "value": 12378,
+        "value": 8790,
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:01.038Z",
+        "timestamp": "2027-01-02T06:21:49.178Z",
         "meta": {
           "units": "s",
           "description": "Seconds until the next tide extreme (high or low water)"
@@ -327,7 +327,7 @@
         },
         "value": 0.7858018729180212,
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:01.038Z"
+        "timestamp": "2027-01-02T06:21:49.178Z"
       },
       "timeLow": {
         "meta": {
@@ -336,7 +336,7 @@
         },
         "value": "2027-01-02T08:48:18.620Z",
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:01.038Z"
+        "timestamp": "2027-01-02T06:21:49.178Z"
       },
       "heightHigh": {
         "meta": {
@@ -348,7 +348,7 @@
         },
         "value": 2.0077697769685425,
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:01.038Z"
+        "timestamp": "2027-01-02T06:21:49.178Z"
       },
       "timeHigh": {
         "meta": {
@@ -357,7 +357,7 @@
         },
         "value": "2027-01-02T15:20:00.478Z",
         "$source": "tides",
-        "timestamp": "2027-01-02T05:22:01.038Z"
+        "timestamp": "2027-01-02T06:21:49.178Z"
       }
     },
     "inside": {
@@ -386,7 +386,7 @@
           },
           "value": 280.15,
           "$source": "OpenPlotter.GPIO.1W.000000ba9635",
-          "timestamp": "2027-01-02T05:22:05.057Z"
+          "timestamp": "2027-01-02T06:21:09.621Z"
         }
       },
       "temperature": {
@@ -402,9 +402,9 @@
             }
           ]
         },
-        "value": 287.525,
+        "value": 287.0875,
         "$source": "OpenPlotter.GPIO.1W.000000b94a30",
-        "timestamp": "2027-01-02T05:22:06.001Z"
+        "timestamp": "2027-01-02T06:21:11.546Z"
       },
       "freezer": {
         "temperature": {
@@ -432,9 +432,9 @@
               "visual"
             ]
           },
-          "value": 265.65,
+          "value": 268.15,
           "$source": "OpenPlotter.GPIO.1W.000000b4c4ab",
-          "timestamp": "2027-01-02T05:22:06.133Z"
+          "timestamp": "2027-01-02T06:21:11.697Z"
         }
       }
     },
@@ -444,9 +444,9 @@
           "description": "Outside air temperature.",
           "units": "K"
         },
-        "value": 283.15,
+        "value": 282.65,
         "$source": "OpenPlotter.GPIO.1W.000000b94d14",
-        "timestamp": "2027-01-02T05:22:05.189Z"
+        "timestamp": "2027-01-02T06:21:09.753Z"
       }
     },
     "sunlight": {
@@ -456,126 +456,126 @@
             "description": "Time today of nightEnd at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-01T13:51:01.135Z",
+          "value": "2027-01-01T13:51:01.132Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "nauticalDawn": {
           "meta": {
             "description": "Time today of nauticalDawn at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-01T14:22:54.513Z",
+          "value": "2027-01-01T14:22:54.510Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "dawn": {
           "meta": {
             "description": "Time today of dawn at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-01T14:55:43.263Z",
+          "value": "2027-01-01T14:55:43.260Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "sunrise": {
           "meta": {
             "description": "Time today of sunrise at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-01T15:25:00.197Z",
+          "value": "2027-01-01T15:25:00.194Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "sunriseEnd": {
           "meta": {
             "description": "Time today of sunriseEnd at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-01T15:28:05.646Z",
+          "value": "2027-01-01T15:28:05.643Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "solarNoon": {
           "meta": {
             "description": "Time today of solarNoon at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-01T20:13:09.226Z",
+          "value": "2027-01-01T20:13:09.223Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "sunsetStart": {
           "meta": {
             "description": "Time today of sunsetStart at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-02T00:58:20.588Z",
+          "value": "2027-01-02T00:58:20.585Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "sunset": {
           "meta": {
             "description": "Time today of sunset at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-02T01:01:26.037Z",
+          "value": "2027-01-02T01:01:26.034Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "dusk": {
           "meta": {
             "description": "Time today of dusk at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-02T01:30:42.970Z",
+          "value": "2027-01-02T01:30:42.967Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "nauticalDusk": {
           "meta": {
             "description": "Time today of nauticalDusk at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-02T02:03:31.720Z",
+          "value": "2027-01-02T02:03:31.717Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "night": {
           "meta": {
             "description": "Time today of night at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-02T02:35:25.099Z",
+          "value": "2027-01-02T02:35:25.096Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "nadir": {
           "meta": {
             "description": "Time today of nadir at the vessel's position",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-01T08:13:09.226Z",
+          "value": "2027-01-01T08:13:09.223Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "nextSunrise": {
           "meta": {
             "description": "The next sunrise",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-02T15:25:08.107Z",
+          "value": "2027-01-02T15:25:08.104Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "nextSunset": {
           "meta": {
             "description": "The next sunset",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-03T01:02:15.256Z",
+          "value": "2027-01-03T01:02:15.253Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         }
       },
       "altitude": {
@@ -583,18 +583,18 @@
           "description": "Altitude of the sun above the horizon",
           "units": "rad"
         },
-        "value": -0.8675555257839602,
+        "value": -1.066039712530892,
         "$source": "signalk-sunset",
-        "timestamp": "2027-01-02T05:17:31.657Z"
+        "timestamp": "2027-01-02T06:17:19.756Z"
       },
       "azimuth": {
         "meta": {
           "description": "Azimuth of the sun, clockwise from true north",
           "units": "rad"
         },
-        "value": 4.864897423588778,
+        "value": 5.106191152364729,
         "$source": "signalk-sunset",
-        "timestamp": "2027-01-02T05:17:31.657Z"
+        "timestamp": "2027-01-02T06:17:19.756Z"
       }
     },
     "moon": {
@@ -604,28 +604,28 @@
             "description": "Moonrise today (local mean time), if any",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-01T10:01:57.678Z",
+          "value": "2027-01-01T10:01:57.675Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "set": {
           "meta": {
             "description": "Moonset today (local mean time), if any",
             "units": "RFC 3339 (UTC)"
           },
-          "value": "2027-01-01T20:30:45.607Z",
+          "value": "2027-01-01T20:30:45.604Z",
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "alwaysUp": {
           "value": false,
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         },
         "alwaysDown": {
           "value": false,
           "$source": "signalk-sunset",
-          "timestamp": "2027-01-02T05:17:31.657Z"
+          "timestamp": "2027-01-02T06:17:19.756Z"
         }
       },
       "fraction": {
@@ -633,18 +633,18 @@
           "description": "Illuminated fraction of the moon",
           "units": "ratio"
         },
-        "value": 0.26509295473995786,
+        "value": 0.2614957058401015,
         "$source": "signalk-sunset",
-        "timestamp": "2027-01-02T05:17:31.657Z"
+        "timestamp": "2027-01-02T06:17:19.756Z"
       },
       "phase": {
         "meta": {
           "description": "Moon phase: 0 new, 0.25 first quarter, 0.5 full, 0.75 last quarter",
           "units": "ratio"
         },
-        "value": 0.828546911605724,
+        "value": 0.8298531845976838,
         "$source": "signalk-sunset",
-        "timestamp": "2027-01-02T05:17:31.657Z"
+        "timestamp": "2027-01-02T06:17:19.756Z"
       },
       "phaseName": {
         "meta": {
@@ -652,34 +652,34 @@
         },
         "value": "Waning Crescent",
         "$source": "signalk-sunset",
-        "timestamp": "2027-01-02T05:17:31.657Z"
+        "timestamp": "2027-01-02T06:17:19.756Z"
       },
       "angle": {
         "meta": {
           "description": "Midpoint angle of the bright limb (negative while waxing)",
           "units": "rad"
         },
-        "value": 1.8533584888347627,
+        "value": 1.8501340414603686,
         "$source": "signalk-sunset",
-        "timestamp": "2027-01-02T05:17:31.657Z"
+        "timestamp": "2027-01-02T06:17:19.756Z"
       },
       "altitude": {
         "meta": {
           "description": "Altitude of the moon above the horizon",
           "units": "rad"
         },
-        "value": -1.0961535181538606,
+        "value": -0.9226444674348215,
         "$source": "signalk-sunset",
-        "timestamp": "2027-01-02T05:17:31.657Z"
+        "timestamp": "2027-01-02T06:17:19.756Z"
       },
       "azimuth": {
         "meta": {
           "description": "Azimuth of the moon, clockwise from true north",
           "units": "rad"
         },
-        "value": 0.9407181577402843,
+        "value": 1.2474682773957513,
         "$source": "signalk-sunset",
-        "timestamp": "2027-01-02T05:17:31.657Z"
+        "timestamp": "2027-01-02T06:17:19.756Z"
       },
       "visible": {
         "meta": {
@@ -687,7 +687,7 @@
         },
         "value": false,
         "$source": "signalk-sunset",
-        "timestamp": "2027-01-02T05:17:31.657Z"
+        "timestamp": "2027-01-02T06:17:19.756Z"
       }
     },
     "sun": {
@@ -696,16 +696,14 @@
       },
       "value": "night",
       "$source": "signalk-sunset",
-      "timestamp": "2027-01-02T05:17:31.657Z"
+      "timestamp": "2027-01-02T06:17:19.756Z"
     },
     "mode": {
       "meta": {
         "description": "day or night, switched at sunrise and sunset",
         "supportsPut": true
       },
-      "value": "night",
-      "$source": "signalk-sunset",
-      "timestamp": "2027-01-02T04:22:42.193Z"
+      "$source": "signalk-sunset"
     }
   },
   "registrations": {
@@ -886,7 +884,7 @@
         },
         "value": "B",
         "$source": "can0.2",
-        "timestamp": "2027-01-02T05:22:10.121Z",
+        "timestamp": "2027-01-02T06:22:01.364Z",
         "pgn": 129039
       }
     },
@@ -896,9 +894,9 @@
           "description": "",
           "units": "db"
         },
-        "value": -70,
+        "value": -88,
         "$source": "fuel.reserve",
-        "timestamp": "2027-01-02T05:22:09.661Z"
+        "timestamp": "2027-01-02T06:21:58.502Z"
       },
       "battery": {
         "voltage": {
@@ -908,7 +906,7 @@
           },
           "value": 2.9375,
           "$source": "fuel.reserve",
-          "timestamp": "2027-01-02T05:22:09.661Z"
+          "timestamp": "2027-01-02T06:21:58.503Z"
         },
         "strength": {
           "meta": {
@@ -931,7 +929,7 @@
           },
           "value": 1,
           "$source": "fuel.reserve",
-          "timestamp": "2027-01-02T05:22:09.661Z"
+          "timestamp": "2027-01-02T06:21:58.503Z"
         }
       },
       "readingQuality": {
@@ -940,7 +938,7 @@
         },
         "value": 3,
         "$source": "fuel.reserve",
-        "timestamp": "2027-01-02T05:22:09.661Z"
+        "timestamp": "2027-01-02T06:21:58.503Z"
       },
       "reachable": {
         "meta": {
@@ -948,7 +946,7 @@
         },
         "value": true,
         "$source": "fuel.reserve",
-        "timestamp": "2027-01-02T05:22:09.661Z"
+        "timestamp": "2027-01-02T06:21:58.502Z"
       }
     },
     "propane_b_CD_A5_8E_1A_0E_FC": {
@@ -957,9 +955,9 @@
           "description": "",
           "units": "db"
         },
-        "value": -71,
+        "value": -74,
         "$source": "propane.b",
-        "timestamp": "2027-01-02T05:22:09.295Z"
+        "timestamp": "2027-01-02T06:21:58.073Z"
       },
       "battery": {
         "voltage": {
@@ -969,7 +967,7 @@
           },
           "value": 2.90625,
           "$source": "propane.b",
-          "timestamp": "2027-01-02T05:22:09.295Z"
+          "timestamp": "2027-01-02T06:21:58.073Z"
         },
         "strength": {
           "meta": {
@@ -992,16 +990,16 @@
           },
           "value": 1,
           "$source": "propane.b",
-          "timestamp": "2027-01-02T05:22:09.295Z"
+          "timestamp": "2027-01-02T06:21:58.073Z"
         }
       },
       "readingQuality": {
         "meta": {
           "description": ""
         },
-        "value": 3,
+        "value": 2,
         "$source": "propane.b",
-        "timestamp": "2027-01-02T05:22:09.296Z"
+        "timestamp": "2027-01-02T06:21:58.074Z"
       },
       "reachable": {
         "meta": {
@@ -1009,7 +1007,7 @@
         },
         "value": true,
         "$source": "propane.b",
-        "timestamp": "2027-01-02T05:22:09.295Z"
+        "timestamp": "2027-01-02T06:21:58.073Z"
       }
     },
     "blackwater_stern_D3_8C_0D_58_BA_27": {
@@ -1020,7 +1018,7 @@
         },
         "value": -73,
         "$source": "blackwater.stern",
-        "timestamp": "2027-01-02T05:22:08.993Z"
+        "timestamp": "2027-01-02T06:21:57.736Z"
       },
       "battery": {
         "voltage": {
@@ -1030,7 +1028,7 @@
           },
           "value": 2.875,
           "$source": "blackwater.stern",
-          "timestamp": "2027-01-02T05:22:08.993Z"
+          "timestamp": "2027-01-02T06:21:57.736Z"
         },
         "strength": {
           "meta": {
@@ -1053,7 +1051,7 @@
           },
           "value": 1,
           "$source": "blackwater.stern",
-          "timestamp": "2027-01-02T05:22:08.993Z"
+          "timestamp": "2027-01-02T06:21:57.737Z"
         }
       },
       "readingQuality": {
@@ -1062,7 +1060,7 @@
         },
         "value": 0,
         "$source": "blackwater.stern",
-        "timestamp": "2027-01-02T05:22:08.993Z"
+        "timestamp": "2027-01-02T06:21:57.737Z"
       },
       "reachable": {
         "meta": {
@@ -1070,7 +1068,7 @@
         },
         "value": true,
         "$source": "blackwater.stern",
-        "timestamp": "2027-01-02T05:22:08.993Z"
+        "timestamp": "2027-01-02T06:21:57.736Z"
       }
     }
   },
@@ -1257,7 +1255,7 @@
           }
         },
         "$source": "blackwater.stern",
-        "timestamp": "2027-01-02T05:22:01.546Z"
+        "timestamp": "2027-01-02T06:21:49.680Z"
       }
     },
     "tanks": {
@@ -1646,8 +1644,7 @@
           "displayName": "Next Heading",
           "shortName": "NextHDG"
         },
-        "$source": "signalk-racer.XX",
-        "timestamp": "2027-01-02T04:22:13.361Z"
+        "$source": "signalk-racer.XX"
       },
       "nextLegLength": {
         "meta": {
@@ -1660,8 +1657,7 @@
           "displayName": "Next Length",
           "shortName": "NextLEN"
         },
-        "$source": "signalk-racer.XX",
-        "timestamp": "2027-01-02T04:22:13.361Z"
+        "$source": "signalk-racer.XX"
       },
       "nextLegTrueWindAngle": {
         "meta": {
@@ -1671,8 +1667,7 @@
           "displayName": "Next TWA",
           "shortName": "NextTWA"
         },
-        "$source": "signalk-racer.XX",
-        "timestamp": "2027-01-02T04:22:13.361Z"
+        "$source": "signalk-racer.XX"
       },
       "startLinePort": {
         "meta": {
@@ -1699,7 +1694,7 @@
           "supportsPut": true
         },
         "$source": "signalk-racer.XX",
-        "timestamp": "2027-01-02T05:22:10.052Z"
+        "timestamp": "2027-01-02T06:22:01.469Z"
       },
       "startLineStb": {
         "meta": {
@@ -1726,7 +1721,7 @@
           "supportsPut": true
         },
         "$source": "signalk-racer.XX",
-        "timestamp": "2027-01-02T05:22:10.052Z"
+        "timestamp": "2027-01-02T06:22:01.469Z"
       },
       "startLineLength": {
         "meta": {
@@ -1740,7 +1735,7 @@
           "shortName": "SLL"
         },
         "$source": "signalk-racer.XX",
-        "timestamp": "2027-01-02T05:22:10.052Z"
+        "timestamp": "2027-01-02T06:22:01.469Z"
       },
       "startLineBearing": {
         "meta": {
@@ -1751,7 +1746,7 @@
           "shortName": "SLB"
         },
         "$source": "signalk-racer.XX",
-        "timestamp": "2027-01-02T05:22:10.052Z"
+        "timestamp": "2027-01-02T06:22:01.469Z"
       }
     },
     "attitude": {
@@ -1776,11 +1771,11 @@
         }
       },
       "value": {
-        "pitch": -0.0032,
-        "roll": -0.0081
+        "pitch": -0.0026,
+        "roll": -0.0076
       },
       "$source": "can0.35",
-      "timestamp": "2027-01-02T05:22:10.303Z",
+      "timestamp": "2027-01-02T06:22:01.616Z",
       "pgn": 127257
     },
     "rateOfTurn": {
@@ -1788,9 +1783,9 @@
         "description": "Rate of turn (+ve is change to starboard). If the value is AIS RIGHT or LEFT, set to +-0.0206 rads and add warning in notifications. Commonly abbreviated ROT.",
         "units": "rad/s"
       },
-      "value": -0.00508125,
+      "value": 0.00393078,
       "$source": "can0.5",
-      "timestamp": "2027-01-02T05:22:10.330Z",
+      "timestamp": "2027-01-02T06:22:01.594Z",
       "pgn": 127251
     },
     "magneticVariation": {
@@ -1800,7 +1795,7 @@
       },
       "value": 0.2347,
       "$source": "can0.7",
-      "timestamp": "2027-01-02T05:22:10.185Z",
+      "timestamp": "2027-01-02T06:22:01.153Z",
       "pgn": 127258,
       "source": {
         "meta": {
@@ -1808,7 +1803,7 @@
         },
         "value": "WMM 2025",
         "$source": "derived-data",
-        "timestamp": "2027-01-02T05:22:09.103Z"
+        "timestamp": "2027-01-02T06:22:01.098Z"
       }
     },
     "headingTrue": {
@@ -1816,18 +1811,18 @@
         "description": "Current true heading of the vessel: headingMagnetic plus magneticVariation. The direction the bow points relative to true north; commonly abbreviated HDG or HDT.",
         "units": "rad"
       },
-      "value": 6.1416,
+      "value": 6.1530000000000005,
       "$source": "derived-data",
-      "timestamp": "2027-01-02T05:22:10.185Z"
+      "timestamp": "2027-01-02T06:22:01.153Z"
     },
     "headingMagnetic": {
       "meta": {
         "description": "Current magnetic heading of the vessel: headingCompass plus magneticDeviation. The direction the bow points relative to magnetic north; commonly abbreviated HDM.",
         "units": "rad"
       },
-      "value": 5.9068,
+      "value": 5.9184,
       "$source": "can0.5",
-      "timestamp": "2027-01-02T05:22:10.305Z",
+      "timestamp": "2027-01-02T06:22:01.619Z",
       "pgn": 127250
     },
     "position": {
@@ -1858,22 +1853,12 @@
         "longitude": -122.3861
       },
       "$source": "gpspuck.GP",
-      "timestamp": "2027-01-02T05:22:10.106Z",
+      "timestamp": "2027-01-02T06:22:01.103Z",
       "values": {
         "can0.2": {
-          "value": {
-            "longitude": -122.3861,
-            "latitude": 37.78
-          },
-          "pgn": 129025,
-          "timestamp": "2027-01-02T04:22:12.268Z"
+          "pgn": 129025
         },
         "can0.7": {
-          "value": {
-            "longitude": -122.3861,
-            "latitude": 37.78
-          },
-          "timestamp": "2027-01-02T04:22:13.105Z",
           "pgn": 129029
         },
         "gpspuck.GP": {
@@ -1881,7 +1866,7 @@
             "latitude": 37.78,
             "longitude": -122.3861
           },
-          "timestamp": "2027-01-02T05:22:10.106Z",
+          "timestamp": "2027-01-02T06:22:01.103Z",
           "sentence": "GLL"
         }
       },
@@ -1892,27 +1877,25 @@
         "description": "Course over ground (magnetic). Commonly abbreviated COG (magnetic).",
         "units": "rad"
       },
-      "value": 5.9605,
+      "value": 5.8229999999999995,
       "$source": "derived-data",
-      "timestamp": "2027-01-02T05:22:10.185Z"
+      "timestamp": "2027-01-02T06:22:01.153Z"
     },
     "speedOverGround": {
       "meta": {
         "description": "Vessel speed over ground. If converting from the AIS 'HIGH' value, set to the AIS maximum speed and add a warning in notifications. Commonly abbreviated SOG.",
         "units": "m/s"
       },
-      "value": 0.04416666666666667,
+      "value": 0.020555555555555553,
       "$source": "gpspuck.GP",
-      "timestamp": "2027-01-02T05:22:10.105Z",
+      "timestamp": "2027-01-02T06:22:01.100Z",
       "values": {
         "can0.7": {
-          "value": 0.05,
-          "pgn": 129026,
-          "timestamp": "2027-01-02T04:22:13.022Z"
+          "pgn": 129026
         },
         "gpspuck.GP": {
-          "value": 0.04416666666666667,
-          "timestamp": "2027-01-02T05:22:10.105Z",
+          "value": 0.020555555555555553,
+          "timestamp": "2027-01-02T06:22:01.100Z",
           "sentence": "VTG"
         }
       },
@@ -1923,9 +1906,20 @@
         "description": "Course over ground (true). Commonly abbreviated COG.",
         "units": "rad"
       },
-      "value": 6.1952,
+      "value": 6.0577,
       "$source": "can0.7",
-      "timestamp": "2027-01-02T05:22:10.350Z",
+      "timestamp": "2027-01-02T06:22:01.611Z",
+      "values": {
+        "can0.7": {
+          "value": 6.0577,
+          "pgn": 129026,
+          "timestamp": "2027-01-02T06:22:01.611Z"
+        },
+        "gpspuck.GP": {
+          "timestamp": "2027-01-02T05:51:59.103Z",
+          "sentence": "VTG"
+        }
+      },
       "pgn": 129026
     },
     "speedThroughWater": {
@@ -1935,7 +1929,7 @@
       },
       "value": 0,
       "$source": "can0.35",
-      "timestamp": "2027-01-02T05:22:10.306Z",
+      "timestamp": "2027-01-02T06:22:01.518Z",
       "pgn": 128259
     },
     "speedThroughWaterReferenceType": {
@@ -1951,30 +1945,26 @@
       },
       "value": "Paddle wheel",
       "$source": "can0.35",
-      "timestamp": "2027-01-02T05:22:10.306Z",
+      "timestamp": "2027-01-02T06:22:01.518Z",
       "pgn": 128259
     },
     "datetime": {
       "meta": {
         "description": "Time and Date from the GNSS Positioning System"
       },
-      "value": "2027-01-02T05:22:10.000Z",
+      "value": "2027-01-02T06:22:01.000Z",
       "$source": "gpspuck.GP",
-      "timestamp": "2027-01-02T05:22:10.103Z",
+      "timestamp": "2027-01-02T06:22:01.098Z",
       "values": {
         "can0.2": {
-          "value": "2027-01-02T04:22:12Z",
-          "pgn": 126992,
-          "timestamp": "2027-01-02T04:22:12.876Z"
+          "pgn": 126992
         },
         "can0.7": {
-          "value": "2027-01-02T04:22:13Z",
-          "timestamp": "2027-01-02T04:22:13.105Z",
           "pgn": 129029
         },
         "gpspuck.GP": {
-          "value": "2027-01-02T05:22:10.000Z",
-          "timestamp": "2027-01-02T05:22:10.103Z",
+          "value": "2027-01-02T06:22:01.000Z",
+          "timestamp": "2027-01-02T06:22:01.098Z",
           "sentence": "RMC"
         }
       },
@@ -1986,23 +1976,19 @@
           "description": "Altitude of antenna",
           "units": "m"
         },
-        "value": 0,
+        "value": -6.9,
         "$source": "gpspuck.GP",
-        "timestamp": "2027-01-02T05:22:10.105Z",
+        "timestamp": "2027-01-02T06:22:01.101Z",
         "values": {
           "can0.2": {
-            "value": -1.9,
-            "pgn": 129029,
-            "timestamp": "2027-01-02T04:22:12.463Z"
+            "pgn": 129029
           },
           "can0.7": {
-            "value": -30.358591,
-            "timestamp": "2027-01-02T04:22:13.105Z",
             "pgn": 129029
           },
           "gpspuck.GP": {
-            "value": 0,
-            "timestamp": "2027-01-02T05:22:10.105Z",
+            "value": -6.9,
+            "timestamp": "2027-01-02T06:22:01.101Z",
             "sentence": "GGA"
           }
         },
@@ -2012,23 +1998,19 @@
         "meta": {
           "description": "Number of satellites"
         },
-        "value": 11,
+        "value": 12,
         "$source": "gpspuck.GP",
-        "timestamp": "2027-01-02T05:22:10.105Z",
+        "timestamp": "2027-01-02T06:22:01.101Z",
         "values": {
           "can0.2": {
-            "value": 12,
-            "pgn": 129029,
-            "timestamp": "2027-01-02T04:22:12.463Z"
+            "pgn": 129029
           },
           "can0.7": {
-            "value": 10,
-            "timestamp": "2027-01-02T04:22:13.105Z",
             "pgn": 129029
           },
           "gpspuck.GP": {
-            "value": 11,
-            "timestamp": "2027-01-02T05:22:10.105Z",
+            "value": 12,
+            "timestamp": "2027-01-02T06:22:01.101Z",
             "sentence": "GGA"
           }
         },
@@ -2038,23 +2020,19 @@
         "meta": {
           "description": "Horizontal Dilution of Precision. Commonly abbreviated HDOP; lower values mean better satellite geometry, which usually gives a more accurate position."
         },
-        "value": 0.86,
+        "value": 0.72,
         "$source": "gpspuck.GP",
-        "timestamp": "2027-01-02T05:22:10.105Z",
+        "timestamp": "2027-01-02T06:22:01.101Z",
         "values": {
           "can0.2": {
-            "value": 0.75,
-            "pgn": 129029,
-            "timestamp": "2027-01-02T04:22:12.463Z"
+            "pgn": 129029
           },
           "can0.7": {
-            "value": 0.8,
-            "timestamp": "2027-01-02T04:22:13.105Z",
             "pgn": 129029
           },
           "gpspuck.GP": {
-            "value": 0.86,
-            "timestamp": "2027-01-02T05:22:10.105Z",
+            "value": 0.72,
+            "timestamp": "2027-01-02T06:22:01.101Z",
             "sentence": "GGA"
           }
         },
@@ -2066,21 +2044,17 @@
         },
         "value": -29.7,
         "$source": "gpspuck.GP",
-        "timestamp": "2027-01-02T05:22:10.105Z",
+        "timestamp": "2027-01-02T06:22:01.101Z",
         "values": {
           "can0.2": {
-            "value": -29.7,
-            "pgn": 129029,
-            "timestamp": "2027-01-02T04:22:12.463Z"
+            "pgn": 129029
           },
           "can0.7": {
-            "value": -32.04,
-            "timestamp": "2027-01-02T04:22:13.105Z",
             "pgn": 129029
           },
           "gpspuck.GP": {
             "value": -29.7,
-            "timestamp": "2027-01-02T05:22:10.105Z",
+            "timestamp": "2027-01-02T06:22:01.101Z",
             "sentence": "GGA"
           }
         },
@@ -2092,17 +2066,15 @@
         },
         "value": "GPS",
         "$source": "can0.7",
-        "timestamp": "2027-01-02T05:22:10.122Z",
+        "timestamp": "2027-01-02T06:22:01.084Z",
         "pgn": 129029,
         "values": {
           "can0.2": {
-            "value": "GPS+SBAS/WAAS",
-            "pgn": 129029,
-            "timestamp": "2027-01-02T04:22:12.463Z"
+            "pgn": 129029
           },
           "can0.7": {
             "value": "GPS",
-            "timestamp": "2027-01-02T05:22:10.122Z",
+            "timestamp": "2027-01-02T06:22:01.084Z",
             "pgn": 129029
           }
         }
@@ -2113,21 +2085,17 @@
         },
         "value": "DGNSS fix",
         "$source": "gpspuck.GP",
-        "timestamp": "2027-01-02T05:22:10.105Z",
+        "timestamp": "2027-01-02T06:22:01.101Z",
         "values": {
           "can0.2": {
-            "value": "DGNSS fix",
-            "pgn": 129029,
-            "timestamp": "2027-01-02T04:22:12.463Z"
+            "pgn": 129029
           },
           "can0.7": {
-            "value": "GNSS Fix",
-            "timestamp": "2027-01-02T04:22:13.105Z",
             "pgn": 129029
           },
           "gpspuck.GP": {
             "value": "DGNSS fix",
-            "timestamp": "2027-01-02T05:22:10.105Z",
+            "timestamp": "2027-01-02T06:22:01.101Z",
             "sentence": "GGA"
           }
         },
@@ -2139,17 +2107,15 @@
         },
         "value": "no Integrity checking",
         "$source": "can0.7",
-        "timestamp": "2027-01-02T05:22:10.122Z",
+        "timestamp": "2027-01-02T06:22:01.084Z",
         "pgn": 129029,
         "values": {
           "can0.2": {
-            "value": "no Integrity checking",
-            "pgn": 129029,
-            "timestamp": "2027-01-02T04:22:12.463Z"
+            "pgn": 129029
           },
           "can0.7": {
             "value": "no Integrity checking",
-            "timestamp": "2027-01-02T05:22:10.122Z",
+            "timestamp": "2027-01-02T06:22:01.084Z",
             "pgn": 129029
           }
         }
@@ -2158,9 +2124,9 @@
         "meta": {
           "description": "Positional Dilution of Precision"
         },
-        "value": 1.64,
+        "value": 1.33,
         "$source": "can0.7",
-        "timestamp": "2027-01-02T05:22:10.122Z",
+        "timestamp": "2027-01-02T06:22:01.084Z",
         "pgn": 129029
       },
       "differentialAge": {
@@ -2169,7 +2135,7 @@
           "units": "s"
         },
         "$source": "gpspuck.GP",
-        "timestamp": "2027-01-02T05:22:10.105Z",
+        "timestamp": "2027-01-02T06:22:01.101Z",
         "sentence": "GGA"
       },
       "differentialReference": {
@@ -2178,7 +2144,7 @@
         },
         "value": 0,
         "$source": "gpspuck.GP",
-        "timestamp": "2027-01-02T05:22:10.105Z",
+        "timestamp": "2027-01-02T06:22:01.101Z",
         "sentence": "GGA"
       },
       "satellitesInView": {
@@ -2186,73 +2152,84 @@
           "description": "Satellites in view of the GNSS receiver: their count, and for each its id, elevation and azimuth in radians, and SNR in dB"
         },
         "value": {
-          "count": 12,
+          "count": 14,
           "satellites": [
             {
-              "id": 5,
-              "elevation": 0.0698131700957136,
-              "azimuth": 0.8552113336724915,
-              "SNR": 25
+              "id": 8,
+              "elevation": 0.15707963271535558,
+              "azimuth": 5.585053607657088
             },
             {
               "id": 10,
-              "elevation": 0.6806784084332075,
-              "azimuth": 4.049163865551388,
-              "SNR": 41
+              "elevation": 1.0646508439596323,
+              "azimuth": 4.625122518841025,
+              "SNR": 43
             },
             {
               "id": 15,
-              "elevation": 0.7679448710528495,
-              "azimuth": 1.3439035243424866,
-              "SNR": 33
-            },
-            {
-              "id": 16,
-              "elevation": 0.4537856056221383,
-              "azimuth": 5.11381470951102,
-              "SNR": 34
-            },
-            {
-              "id": 18,
-              "elevation": 1.134464014055346,
-              "azimuth": 0.48869219066999514,
-              "SNR": 35
-            },
-            {
-              "id": 20,
-              "elevation": 0.38397243552642474,
+              "elevation": 0.5061454831939235,
               "azimuth": 0.8552113336724915,
               "SNR": 28
             },
             {
+              "id": 16,
+              "elevation": 0.3665191430024964,
+              "azimuth": 4.607669226317097,
+              "SNR": 29
+            },
+            {
+              "id": 18,
+              "elevation": 0.9250245037682051,
+              "azimuth": 1.3788101093903435,
+              "SNR": 38
+            },
+            {
+              "id": 20,
+              "elevation": 0.0698131700957136,
+              "azimuth": 0.5934119458135655,
+              "SNR": 17
+            },
+            {
               "id": 23,
-              "elevation": 1.2915436467707015,
-              "azimuth": 4.363323130982099,
-              "SNR": 40
+              "elevation": 1.2391837691989163,
+              "azimuth": 0.1396263401914272,
+              "SNR": 38
+            },
+            {
+              "id": 24,
+              "elevation": 0.174532925239284,
+              "azimuth": 1.710422667344983,
+              "SNR": 14
             },
             {
               "id": 26,
-              "elevation": 0.41887902057428156,
-              "azimuth": 4.363323130982099,
-              "SNR": 33
+              "elevation": 0.12217304766749879,
+              "azimuth": 3.9968039879796033,
+              "SNR": 29
             },
             {
               "id": 27,
-              "elevation": 0.31415926543071115,
-              "azimuth": 5.497787145037446,
-              "SNR": 34
+              "elevation": 0.7155849934810643,
+              "azimuth": 5.323254219798161,
+              "SNR": 38
             },
             {
               "id": 29,
-              "elevation": 0.6632251159092791,
-              "azimuth": 2.460914245873904,
-              "SNR": 36
+              "elevation": 0.20943951028714078,
+              "azimuth": 2.6529004636371165,
+              "SNR": 24
+            },
+            {
+              "id": 32,
+              "elevation": 0.3665191430024964,
+              "azimuth": 3.2637657019746102,
+              "SNR": 35
             },
             {
               "id": 46,
               "elevation": 0.8028514561007063,
               "azimuth": 3.333578872070324,
-              "SNR": 31
+              "SNR": 33
             },
             {
               "id": 48,
@@ -2264,7 +2241,7 @@
           "gnss": "GPS"
         },
         "$source": "gpspuck.GP",
-        "timestamp": "2027-01-02T05:22:10.106Z",
+        "timestamp": "2027-01-02T06:22:01.102Z",
         "sentence": "GSV"
       }
     },
@@ -2275,7 +2252,7 @@
       },
       "value": 1438084,
       "$source": "can0.35",
-      "timestamp": "2027-01-02T05:22:09.710Z",
+      "timestamp": "2027-01-02T06:22:00.858Z",
       "pgn": 128275
     },
     "magneticVariationAgeOfService": {
@@ -2283,9 +2260,9 @@
         "description": "Seconds since the 1st Jan 1970 that the variation calculation was made",
         "units": "s"
       },
-      "value": 1798867330,
+      "value": 1798870921,
       "$source": "gpspuck.GP",
-      "timestamp": "2027-01-02T05:22:10.103Z",
+      "timestamp": "2027-01-02T06:22:01.098Z",
       "sentence": "RMC"
     },
     "state": {
@@ -2294,7 +2271,7 @@
       },
       "value": "moored",
       "$source": "signalk-autostate.XX",
-      "timestamp": "2027-01-02T05:12:38.097Z"
+      "timestamp": "2027-01-02T06:13:02.102Z"
     },
     "trip": {
       "log": {
@@ -2304,7 +2281,7 @@
         },
         "value": 14329,
         "$source": "signalk-triplogger.XX",
-        "timestamp": "2027-01-02T05:22:01.101Z"
+        "timestamp": "2027-01-02T06:21:59.682Z"
       }
     }
   },
@@ -2315,18 +2292,18 @@
           "description": "Deltas the connection delivers per second. The server writes it unless the connection writes it itself, at least every 15 s",
           "units": "Hz"
         },
-        "value": 127.8,
+        "value": 123.6,
         "$source": "signalk-server",
-        "timestamp": "2027-01-02T05:22:06.027Z"
+        "timestamp": "2027-01-02T06:21:59.261Z"
       },
       "writeRate": {
         "meta": {
           "description": "Messages written to the connection per second. The server writes it unless the connection writes it itself, at least every 15 s",
           "units": "Hz"
         },
-        "value": 4.8,
+        "value": 4.2,
         "$source": "signalk-server",
-        "timestamp": "2027-01-02T05:22:06.027Z"
+        "timestamp": "2027-01-02T06:21:59.261Z"
       }
     },
     "tacktick": {
@@ -2346,7 +2323,7 @@
         },
         "value": 0,
         "$source": "signalk-server",
-        "timestamp": "2027-01-02T05:21:01.155Z"
+        "timestamp": "2027-01-02T06:21:39.261Z"
       }
     },
     "nmea0183-tcp": {
@@ -2377,7 +2354,7 @@
         },
         "value": 5,
         "$source": "signalk-server",
-        "timestamp": "2027-01-02T05:21:25.941Z"
+        "timestamp": "2027-01-02T06:17:30.046Z"
       },
       "writeRate": {
         "meta": {
@@ -2421,7 +2398,7 @@
             },
             "value": -5760,
             "$source": "Victron.D0:5B:3A:98:8A:90",
-            "timestamp": "2027-01-02T05:22:10.229693Z"
+            "timestamp": "2027-01-02T06:22:01.417520Z"
           },
           "stateOfCharge": {
             "meta": {
@@ -2460,7 +2437,7 @@
             },
             "value": 0.998,
             "$source": "Victron.D0:5B:3A:98:8A:90",
-            "timestamp": "2027-01-02T05:22:10.229693Z"
+            "timestamp": "2027-01-02T06:22:01.417520Z"
           },
           "timeRemaining": {
             "meta": {
@@ -2469,7 +2446,7 @@
             },
             "value": 864000,
             "$source": "Victron.D0:5B:3A:98:8A:90",
-            "timestamp": "2027-01-02T05:21:35.681906Z"
+            "timestamp": "2027-01-02T06:21:46.466027Z"
           }
         },
         "current": {
@@ -2480,12 +2457,12 @@
           },
           "value": 0,
           "$source": "Victron.D0:5B:3A:98:8A:90",
-          "timestamp": "2027-01-02T05:22:10.229693Z"
+          "timestamp": "2027-01-02T06:22:01.417520Z"
         },
         "power": {
           "value": 0,
           "$source": "Victron.D0:5B:3A:98:8A:90",
-          "timestamp": "2027-01-02T05:22:10.229693Z"
+          "timestamp": "2027-01-02T06:22:01.417520Z"
         },
         "voltage": {
           "meta": {
@@ -2494,7 +2471,7 @@
           },
           "value": 13.1,
           "$source": "Victron.D0:5B:3A:98:8A:90",
-          "timestamp": "2027-01-02T05:22:10.229693Z"
+          "timestamp": "2027-01-02T06:22:01.417520Z"
         }
       }
     },
@@ -2522,7 +2499,7 @@
           },
           "value": "off",
           "$source": "Victron.CB:CE:C2:BE:3D:21",
-          "timestamp": "2027-01-02T05:21:50.701275Z"
+          "timestamp": "2027-01-02T06:18:56.498788Z"
         },
         "current": {
           "meta": {
@@ -2531,7 +2508,7 @@
           },
           "value": 0,
           "$source": "Victron.CB:CE:C2:BE:3D:21",
-          "timestamp": "2027-01-02T05:21:50.701275Z"
+          "timestamp": "2027-01-02T06:18:56.498788Z"
         },
         "loadCurrent": {
           "meta": {
@@ -2540,7 +2517,7 @@
           },
           "value": 0,
           "$source": "Victron.CB:CE:C2:BE:3D:21",
-          "timestamp": "2027-01-02T05:21:50.701275Z"
+          "timestamp": "2027-01-02T06:18:56.498788Z"
         },
         "panelPower": {
           "meta": {
@@ -2549,7 +2526,7 @@
           },
           "value": 0,
           "$source": "Victron.CB:CE:C2:BE:3D:21",
-          "timestamp": "2027-01-02T05:21:50.701275Z"
+          "timestamp": "2027-01-02T06:18:56.498788Z"
         },
         "voltage": {
           "meta": {
@@ -2558,7 +2535,7 @@
           },
           "value": 12.24,
           "$source": "Victron.CB:CE:C2:BE:3D:21",
-          "timestamp": "2027-01-02T05:21:50.701275Z"
+          "timestamp": "2027-01-02T06:18:56.498788Z"
         },
         "yieldToday": {
           "meta": {
@@ -2567,7 +2544,7 @@
           },
           "value": 0,
           "$source": "Victron.CB:CE:C2:BE:3D:21",
-          "timestamp": "2027-01-02T05:21:50.701275Z"
+          "timestamp": "2027-01-02T06:18:56.498788Z"
         }
       }
     }
@@ -2589,7 +2566,7 @@
         },
         "value": 0,
         "$source": "can0.6",
-        "timestamp": "2027-01-02T05:22:10.256Z",
+        "timestamp": "2027-01-02T06:22:01.548Z",
         "pgn": 127488
       },
       "drive": {
@@ -2600,7 +2577,7 @@
           },
           "value": -1,
           "$source": "can0.6",
-          "timestamp": "2027-01-02T05:22:10.256Z",
+          "timestamp": "2027-01-02T06:22:01.548Z",
           "pgn": 127488
         }
       },
@@ -2631,7 +2608,7 @@
       },
       "value": 0,
       "$source": "derived-data",
-      "timestamp": "2027-01-02T05:22:10.103Z"
+      "timestamp": "2027-01-02T06:22:01.518Z"
     },
     "beatAngle": {
       "meta": {
@@ -2640,7 +2617,7 @@
       },
       "value": -0.8255407361933178,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "gybeAngle": {
       "meta": {
@@ -2649,79 +2626,79 @@
       },
       "value": -2.6179938779914944,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "beatAngleVelocityMadeGood": {
       "meta": {
         "description": "Optimal beat VMG for current TWS.",
         "units": "m/s"
       },
-      "value": 0,
+      "value": 0.40470040900929494,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "gybeAngleVelocityMadeGood": {
       "meta": {
         "description": "Optimal run VMG for current TWS.",
         "units": "m/s"
       },
-      "value": 0,
+      "value": 0.6119859843555192,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "targetAngle": {
       "meta": {
         "description": "Target TWA — auto-switches between beat and run, negative to port.",
         "units": "rad"
       },
-      "value": -2.6179938779914944,
+      "value": -0.8255407361933178,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "targetVelocityMadeGood": {
       "meta": {
         "description": "Target VMG — auto-switches between beat and run.",
         "units": "m/s"
       },
-      "value": 0,
+      "value": 0.40470040900929494,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "optimumWindAngle": {
       "meta": {
         "description": "Difference between TWA and run angle, negative to port. The optimal angle comes from the polar for the current true wind speed; zero means sailing at the optimal angle.",
         "units": "rad"
       },
-      "value": -0.2540993773707858,
+      "value": -0.16185181612437882,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "polarSpeed": {
       "meta": {
         "description": "Polar chart boat speed for current TWS and TWA.",
         "units": "m/s"
       },
-      "value": null,
+      "value": 1.0096643756836092,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:14:56.732Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "targetSpeed": {
       "meta": {
         "description": "Boat speed needed to achieve target VMG at the optimal angle.",
         "units": "m/s"
       },
-      "value": 0,
+      "value": 0.5967627197412453,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "polarSpeedRatio": {
       "meta": {
         "description": "Actual boat speed divided by polar speed.",
         "units": "ratio"
       },
-      "value": null,
+      "value": 0,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:14:51.733Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "velocityMadeGood": {
       "meta": {
@@ -2730,34 +2707,34 @@
       },
       "value": 0,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "polarVelocityMadeGood": {
       "meta": {
         "description": "Polar VMG for current TWS. The VMG predicted by the polar, not the vessel's actual VMG.",
         "units": "m/s"
       },
-      "value": 0,
+      "value": 0.40470040900929494,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "polarVelocityMadeGoodRatio": {
       "meta": {
         "description": "Actual VMG divided by polar VMG.",
         "units": "ratio"
       },
-      "value": null,
+      "value": 0,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:14:51.733Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "maxSpeed": {
       "meta": {
         "description": "Maximum polar boat speed for current TWS.",
         "units": "m/s"
       },
-      "value": 0,
+      "value": 1.0993783307282186,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "maxSpeedAngle": {
       "meta": {
@@ -2766,16 +2743,16 @@
       },
       "value": -1.3089969389957472,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     },
     "tackTrue": {
       "meta": {
         "description": "Opposite tack heading relative to true north.",
         "units": "rad"
       },
-      "value": 3.529287354820383,
+      "value": 5.325967494539373,
       "$source": "signalk-polar-performance-plugin",
-      "timestamp": "2027-01-02T05:22:10.253Z"
+      "timestamp": "2027-01-02T06:22:01.381Z"
     }
   },
   "tanks": {
@@ -2803,7 +2780,7 @@
           },
           "value": 180.38862634799997,
           "$source": "derived-data",
-          "timestamp": "2027-01-02T05:22:10.232Z"
+          "timestamp": "2027-01-02T06:21:59.572Z"
         },
         "currentLevel": {
           "meta": {
@@ -2812,7 +2789,7 @@
           },
           "value": 0.00084,
           "$source": "can0.6",
-          "timestamp": "2027-01-02T05:22:10.232Z",
+          "timestamp": "2027-01-02T06:21:59.572Z",
           "pgn": 127505
         },
         "capacity": {
@@ -2822,7 +2799,7 @@
           },
           "value": 214748.36469999998,
           "$source": "can0.6",
-          "timestamp": "2027-01-02T05:22:10.232Z",
+          "timestamp": "2027-01-02T06:21:59.572Z",
           "pgn": 127505
         }
       },
@@ -2834,7 +2811,7 @@
           },
           "value": 286.15,
           "$source": "fuel.reserve",
-          "timestamp": "2027-01-02T05:22:09.661Z"
+          "timestamp": "2027-01-02T06:21:58.503Z"
         },
         "capacity": {
           "meta": {
@@ -2843,7 +2820,7 @@
           },
           "value": 0.11356229999999999,
           "$source": "derived-data",
-          "timestamp": "2027-01-02T05:22:09.661Z"
+          "timestamp": "2027-01-02T06:21:58.503Z"
         },
         "currentVolume": {
           "meta": {
@@ -2852,7 +2829,7 @@
           },
           "value": 0.08841649940970552,
           "$source": "derived-data",
-          "timestamp": "2027-01-02T05:22:09.661Z"
+          "timestamp": "2027-01-02T06:21:58.503Z"
         },
         "currentLevel": {
           "meta": {
@@ -2862,7 +2839,7 @@
           },
           "value": 0.7785726373075001,
           "$source": "fuel.reserve",
-          "timestamp": "2027-01-02T05:22:09.661Z"
+          "timestamp": "2027-01-02T06:21:58.503Z"
         }
       }
     },
@@ -2875,7 +2852,7 @@
           },
           "value": 146.02888799599998,
           "$source": "derived-data",
-          "timestamp": "2027-01-02T05:22:10.232Z"
+          "timestamp": "2027-01-02T06:21:59.573Z"
         },
         "currentLevel": {
           "meta": {
@@ -2884,7 +2861,7 @@
           },
           "value": 0.00068,
           "$source": "can0.6",
-          "timestamp": "2027-01-02T05:22:10.232Z",
+          "timestamp": "2027-01-02T06:21:59.573Z",
           "pgn": 127505
         },
         "capacity": {
@@ -2894,7 +2871,7 @@
           },
           "value": 214748.36469999998,
           "$source": "can0.6",
-          "timestamp": "2027-01-02T05:22:10.232Z",
+          "timestamp": "2027-01-02T06:21:59.573Z",
           "pgn": 127505
         }
       },
@@ -2906,7 +2883,7 @@
           },
           "value": 214.74836469999997,
           "$source": "derived-data",
-          "timestamp": "2027-01-02T05:22:10.233Z"
+          "timestamp": "2027-01-02T06:21:59.573Z"
         },
         "currentLevel": {
           "meta": {
@@ -2915,7 +2892,7 @@
           },
           "value": 0.001,
           "$source": "can0.6",
-          "timestamp": "2027-01-02T05:22:10.233Z",
+          "timestamp": "2027-01-02T06:21:59.573Z",
           "pgn": 127505
         },
         "capacity": {
@@ -2925,7 +2902,7 @@
           },
           "value": 214748.36469999998,
           "$source": "can0.6",
-          "timestamp": "2027-01-02T05:22:10.233Z",
+          "timestamp": "2027-01-02T06:21:59.573Z",
           "pgn": 127505
         }
       }
@@ -2962,7 +2939,7 @@
           },
           "value": 0.00068,
           "$source": "can0.6",
-          "timestamp": "2027-01-02T05:22:10.234Z",
+          "timestamp": "2027-01-02T06:21:59.575Z",
           "pgn": 127505
         },
         "capacity": {
@@ -2972,7 +2949,7 @@
           },
           "value": 214748.36469999998,
           "$source": "can0.6",
-          "timestamp": "2027-01-02T05:22:10.234Z",
+          "timestamp": "2027-01-02T06:21:59.575Z",
           "pgn": 127505
         }
       }
@@ -2986,7 +2963,7 @@
           },
           "value": 282.15,
           "$source": "propane.b",
-          "timestamp": "2027-01-02T05:22:09.296Z"
+          "timestamp": "2027-01-02T06:21:58.073Z"
         },
         "currentLevel": {
           "meta": {
@@ -3006,7 +2983,7 @@
           },
           "value": 0.3778950430434784,
           "$source": "propane.b",
-          "timestamp": "2027-01-02T05:22:09.296Z"
+          "timestamp": "2027-01-02T06:21:58.074Z"
         }
       }
     },
@@ -3019,7 +2996,7 @@
           },
           "value": 284.15,
           "$source": "blackwater.stern",
-          "timestamp": "2027-01-02T05:22:08.993Z"
+          "timestamp": "2027-01-02T06:21:57.737Z"
         },
         "currentLevel": {
           "meta": {
@@ -3028,7 +3005,7 @@
           },
           "value": 0,
           "$source": "blackwater.stern",
-          "timestamp": "2027-01-02T05:22:08.993Z"
+          "timestamp": "2027-01-02T06:21:57.737Z"
         }
       }
     }
@@ -3036,36 +3013,36 @@
   "internet": {
     "ping": {
       "jitter": {
-        "value": 7.751,
+        "value": 6.239,
         "$source": "signalk-plugin-internet-speed",
-        "timestamp": "2027-01-02T04:22:38.030Z"
+        "timestamp": "2027-01-02T05:22:54.923Z"
       },
       "latency": {
-        "value": 41.474,
+        "value": 33.51,
         "$source": "signalk-plugin-internet-speed",
-        "timestamp": "2027-01-02T04:22:38.030Z"
+        "timestamp": "2027-01-02T05:22:54.923Z"
       }
     },
     "packetLoss": {
       "value": 0,
       "$source": "signalk-plugin-internet-speed",
-      "timestamp": "2027-01-02T04:22:38.030Z"
+      "timestamp": "2027-01-02T05:22:54.923Z"
     },
     "ISP": {
       "value": "Verizon Wireless",
       "$source": "signalk-plugin-internet-speed",
-      "timestamp": "2027-01-02T04:22:38.030Z"
+      "timestamp": "2027-01-02T05:22:54.923Z"
     },
     "speed": {
       "download": {
-        "value": 15.7061625,
+        "value": 16.2932625,
         "$source": "signalk-plugin-internet-speed",
-        "timestamp": "2027-01-02T04:22:38.030Z"
+        "timestamp": "2027-01-02T05:22:54.923Z"
       },
       "upload": {
-        "value": 16.9857375,
+        "value": 18.7075,
         "$source": "signalk-plugin-internet-speed",
-        "timestamp": "2027-01-02T04:22:38.030Z"
+        "timestamp": "2027-01-02T05:22:54.923Z"
       }
     }
   }
